@@ -1,0 +1,10 @@
+export * from './components/AudioUploader';
+export * from './components/TranscriptionEditor';
+export * from './components/TopicSummary';
+export * from './components/ReunioesDashboard';
+export * from './components/ReunioesHistoryList';
+export * from './components/EditableListSection';
+export * from './components/Header';
+export * from './hooks/useAudioUpload';
+export * from './hooks/useTranscription';
+export { supabase } from './services/supabaseClient';
